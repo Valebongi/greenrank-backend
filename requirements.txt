@@ -1,5 +1,5 @@
-# Dependencias del Backend Chatbot
-# Python 3.9+
+# Dependencias del Backend Chatbot Flask
+# Python 3.11+
 
 # Framework Flask
 Flask==3.0.0
@@ -8,11 +8,5 @@ flask-cors==4.0.0
 # Servidor de producción
 gunicorn==21.2.0
 
-# Variables de entorno
+# Variables de entorno (opcional)
 python-dotenv==1.0.0
-
-# Opcional: Para integración con Gemini
-google-generativeai==0.3.2
-fastapi==0.109.0
-uvicorn[standard]==0.27.0
-pydantic==2.5.3
